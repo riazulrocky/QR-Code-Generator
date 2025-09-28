@@ -1,2 +1,10 @@
-# QR-Code-Generator
-A simple Python project to generate and customize QR codes using the qrcode library and Pillow.
+# QR Code Generator
+
+A Python project to generate **customizable QR codes** using the `qrcode` library and Pillow.
+
+## 📦 Installation
+
+Install the required dependencies:
+
+```bash
+pip install qrcode[pil]
